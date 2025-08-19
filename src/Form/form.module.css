@@ -1,0 +1,16 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+.input {
+    height: 2vh;
+    font-size: 2vh;
+    margin-bottom: 1vh;
+}
+
+.error {
+    color: red;
+    font-size: 0.5em;
+}
